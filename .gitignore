@@ -11,3 +11,4 @@ train
 train_masks
 imagenet1000_clsidx_to_labels.txt
 PennFudanPed
+crack_segmentation_dataset
